@@ -54,10 +54,10 @@
       box-shadow: 12px 14px 0 #2b1b14aa, inset 0 0 35px #2b1b1444;
       transform: rotate(2deg);
     }
-    .monogram {
-      width: 150px; height: 150px; display: grid; place-items: center;
-      border: 2px solid var(--gold); border-radius: 50%; color: var(--cream);
-      font-family: Georgia, serif; font-size: 3.4rem; letter-spacing: 4px;
+    .profile-photo {
+      width: 190px; height: 190px; display: block;
+      object-fit: cover; object-position: center;
+      border: 5px solid var(--gold); border-radius: 50%;
       box-shadow: 0 0 0 10px #d4ad7018, 0 0 0 20px #d4ad700d;
     }
     .hero-card small { color: #ead7bd; letter-spacing: 3px; margin-top: 18px; }
@@ -102,9 +102,9 @@
         <h1>謝宇杰</h1>
         <p>你好！歡迎來到我的個人介紹頁。這裡用溫暖的木質色調，分享我的興趣與專長。</p>
       </div>
-      <div class="hero-card" aria-label="謝宇杰個人標誌">
+      <div class="hero-card" aria-label="謝宇杰個人頭像">
         <div>
-          <div class="monogram">宇杰</div>
+          <img class="profile-photo" src="./profile.JPG" alt="謝宇杰的個人照片">
           <small>PERSONAL PROFILE</small>
         </div>
       </div>
