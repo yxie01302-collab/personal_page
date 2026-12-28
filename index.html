@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4b3022">
+  <title>謝宇杰｜個人介紹</title>
+  <style>
+    :root {
+      --wood-dark: #38251c;
+      --wood: #65432f;
+      --wood-mid: #8b6043;
+      --cream: #f5ead8;
+      --paper: #fff8ed;
+      --gold: #d4ad70;
+      --ink: #39291f;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background:
+        linear-gradient(90deg, rgba(55,31,18,.08) 1px, transparent 1px),
+        linear-gradient(0deg, rgba(55,31,18,.035) 1px, transparent 1px),
+        #d9c1a1;
+      background-size: 18px 18px, 100% 7px, auto;
+    }
+    .site-header {
+      background: linear-gradient(135deg, #38251c, #704a32 58%, #4a3022);
+      color: var(--cream);
+      border-bottom: 5px solid var(--gold);
+      box-shadow: 0 5px 18px #38251c55;
+    }
+    nav {
+      max-width: 1080px; margin: auto; padding: 18px 24px;
+      display: flex; justify-content: space-between; align-items: center; gap: 20px;
+    }
+    .brand { font-family: Georgia, serif; letter-spacing: 2px; font-weight: 700; }
+    nav a { color: var(--cream); text-decoration: none; margin-left: 20px; font-size: .92rem; }
+    nav a:hover { color: var(--gold); }
+    .hero {
+      max-width: 1080px; margin: auto; padding: 82px 24px 92px;
+      display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: 48px;
+    }
+    .eyebrow { color: var(--gold); letter-spacing: 4px; font-size: .8rem; font-weight: 700; }
+    h1 { font-family: Georgia, "Noto Serif TC", serif; font-size: clamp(3rem, 8vw, 5.6rem); margin: 14px 0; line-height: 1.12; }
+    .hero p { color: #f2e3cf; font-size: 1.08rem; line-height: 2; max-width: 540px; }
+    .hero-card {
+      min-height: 300px; padding: 30px; display: grid; place-items: center; text-align: center;
+      border: 1px solid #d4ad7080; border-radius: 8px;
+      background: linear-gradient(145deg, #8b6043, #4a3022);
+      box-shadow: 12px 14px 0 #2b1b14aa, inset 0 0 35px #2b1b1444;
+      transform: rotate(2deg);
+    }
+    .monogram {
+      width: 150px; height: 150px; display: grid; place-items: center;
+      border: 2px solid var(--gold); border-radius: 50%; color: var(--cream);
+      font-family: Georgia, serif; font-size: 3.4rem; letter-spacing: 4px;
+      box-shadow: 0 0 0 10px #d4ad7018, 0 0 0 20px #d4ad700d;
+    }
+    .hero-card small { color: #ead7bd; letter-spacing: 3px; margin-top: 18px; }
+    main { max-width: 1080px; margin: -26px auto 70px; padding: 0 24px; }
+    .section-title { display: flex; align-items: center; gap: 14px; margin: 0 0 24px; font-family: Georgia, serif; font-size: 1.8rem; }
+    .section-title:after { content: ""; height: 1px; flex: 1; background: #8b604366; }
+    .intro-panel {
+      background: var(--paper); padding: 38px; border: 1px solid #a77b55;
+      box-shadow: 0 8px 22px #4b30221c; border-radius: 5px;
+    }
+    .intro-panel > p { line-height: 2; margin: 0; color: #665044; }
+    .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 24px; }
+    .info-card {
+      background: linear-gradient(145deg, #fff9ef, #ead8bd);
+      padding: 30px; border: 1px solid #a77b55; border-top: 5px solid var(--wood-mid);
+      box-shadow: 0 7px 16px #4b30221c;
+    }
+    .info-card .symbol { font-size: 2rem; }
+    .info-card h3 { margin: 12px 0 8px; font-size: 1.35rem; }
+    .info-card p { color: #725947; line-height: 1.8; margin-bottom: 0; }
+    .tag { display: inline-block; margin-top: 18px; padding: 7px 13px; color: #fff4e3; background: var(--wood); border-radius: 2px; font-size: .85rem; }
+    footer { text-align: center; color: #f0dfc9; background: var(--wood-dark); padding: 25px; border-top: 4px solid var(--gold); letter-spacing: 1px; }
+    @media (max-width: 700px) {
+      nav { align-items: flex-start; flex-direction: column; }
+      nav a { margin: 0 16px 0 0; }
+      .hero { grid-template-columns: 1fr; padding-top: 55px; gap: 30px; }
+      .hero-card { min-height: 240px; transform: none; }
+      .cards { grid-template-columns: 1fr; }
+      .intro-panel { padding: 26px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav aria-label="主要導覽">
+      <div class="brand">MY WOODEN CORNER</div>
+      <div><a href="#about">關於我</a><a href="#interests">興趣與專長</a></div>
+    </nav>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">WELCOME TO MY PAGE</div>
+        <h1>謝宇杰</h1>
+        <p>你好！歡迎來到我的個人介紹頁。這裡用溫暖的木質色調，分享我的興趣與專長。</p>
+      </div>
+      <div class="hero-card" aria-label="謝宇杰個人標誌">
+        <div>
+          <div class="monogram">宇杰</div>
+          <small>PERSONAL PROFILE</small>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="intro-panel" id="about">
+      <h2 class="section-title">關於我</h2>
+      <p>我是謝宇杰。運動是生活中很重要的一部分，透過不同的運動體驗團隊合作、專注與挑戰自我。希望持續累積經驗，讓自己每天都有新的進步。</p>
+    </section>
+
+    <section id="interests" style="margin-top: 48px;">
+      <h2 class="section-title">興趣與專長</h2>
+      <div class="cards">
+        <article class="info-card">
+          <div class="symbol" aria-hidden="true">🏐</div>
+          <h3>興趣｜躲避球</h3>
+          <p>喜歡躲避球帶來的速度感與團隊合作，在比賽中培養反應力、默契和臨場判斷。</p>
+          <span class="tag">團隊合作・敏捷反應</span>
+        </article>
+        <article class="info-card">
+          <div class="symbol" aria-hidden="true">🚣</div>
+          <h3>專長｜西式划船</h3>
+          <p>透過划船訓練專注、節奏與協調，重視每一次動作的穩定，也享受持續突破自己的過程。</p>
+          <span class="tag">專注・節奏・協調</span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 謝宇杰 · PERSONAL PROFILE</footer>
+</body>
+</html>
